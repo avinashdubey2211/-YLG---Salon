@@ -1,16 +1,92 @@
 
-import './App.css'
+// import './App.css'
+// import Home from './Pages/Home/Home'
+// import InfoCards from './Pages/InfoCards/InfoCards'
+// import Service_Menu from './Pages/Service_Menu/Service_Menu'
+// import Trending_Offers from './Pages/Trending_Offers/Trending_Offers'
+// import WaxingSection from './Pages/WaxingSection/WaxingSection'
+// import Navbar from './Shared/Navbar/Navbar'
 
-function App() {
+// function App() {
  
 
-  return (
-    <main class="flex justify-center gap-4 flex-col min-h-screen">
-    <h1 class="text-3xl text-center font-bold underline">React & Tailwind CSS Starter Pack</h1>
-    <p class="text-center text-xl">This is a starter pack for React & Tailwind CSS projects.</p>
-    <img src="https://bit.ly/3wsmzTy" alt="meme" class="mx-auto" />
-  </main>
-  )
+//   return (
+//     <>
+//     <Navbar/>
+//      <Home/>
+//      <InfoCards/>
+//      <Service_Menu/>
+//      <Trending_Offers/>
+//      <WaxingSection/>
+//     </>
+//   )
+// }
+
+// export default App
+
+
+
+
+import React, { useEffect } from "react";
+import { FaWhatsapp } from "react-icons/fa";
+import Homes from './Page/Homes/Index'
+import './App.css'
+import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
+// import Home from './Page/Home/Index.jsx'
+import Navbar from './Shared/Navbar/Navbar'
+
+// function App() {
+ 
+
+//   return (
+//     <>
+    // <Navbar/>
+    //  <Home/>
+    //  <InfoCards/>
+    //  <Service_Menu/>
+    //  <Trending_Offers/>
+    //  <WaxingSection/>
+//     </>
+//   )
+// }
+
+// export default App
+
+
+
+
+function ScrollToTop() {
 }
 
-export default App
+function App() {
+  return (
+    <>
+      <ScrollToTop />
+
+      <Navbar />
+
+      <Routes>
+        <Route path="/" element={<Homes/>} />
+        {/* <Route path="/productdetail" element={<ProductDetail />} /> */}
+                {/* <Route path="/sarees_detail_pages" element={<Sarees_Detail_Pages />} /> */}
+                                {/* <Route path="/login" element={<Login />} /> */}
+
+
+
+
+      </Routes>
+
+      {/* WhatsApp  Button */}
+      <a
+        href="https://wa.me/917317018945"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="fixed bottom-5 z-50 left-10 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition duration-300"
+      >
+        <FaWhatsapp size={30} />
+      </a>
+    </>
+  );
+}
+
+export default App;
