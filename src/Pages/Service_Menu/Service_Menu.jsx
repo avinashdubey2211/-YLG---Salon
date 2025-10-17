@@ -1,4 +1,6 @@
 import React, { useState } from "react";
+import { useNavigate } from "react-router-dom";
+
 
 const services = [
   {
@@ -35,6 +37,8 @@ const services = [
 
 const Service_Menu = () => {
   const [openIndex, setOpenIndex] = useState(null);
+  const navigate = useNavigate();
+
 
   const handleClick = (index) => {
     setOpenIndex(openIndex === index ? null : index);
@@ -69,7 +73,10 @@ const Service_Menu = () => {
       </div>
 
       {/* Button */}
-      <div className="mt-12">
+      <div
+                      onClick={() => navigate("/service_menu_page")}
+
+       className="mt-12">
         <button className="bg-gradient-to-r from-pink-500 via-yellow-400 to-green-400 text-white font-semibold py-2 px-6 rounded-full shadow-md hover:scale-105 transition-transform duration-300">
           View Service Menu
         </button>

@@ -16,7 +16,7 @@ const Index = () => {
   return (
   <>
      {/* <Navbar/> */}
-     <Home/>
+     {/* <Home/> */}
      <InfoCards/>
      <Service_Menu/>
      <Trending_Offers/>

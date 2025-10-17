@@ -34,6 +34,9 @@ import './App.css'
 import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
 // import Home from './Page/Home/Index.jsx'
 import Navbar from './Shared/Navbar/Navbar'
+import Home_Page from "./Components/Detail_Pages/Home_Pages/Home_Page";
+import Card_detail_Page from "./Components/Detail_Pages/Card_detail_Page/Card_detail_Page";
+import Service_Menu_Page from "./Components/Detail_Pages/ Service_Menu_Page/ Service_Menu_Page";
 
 // function App() {
  
@@ -67,9 +70,9 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Homes/>} />
-        {/* <Route path="/productdetail" element={<ProductDetail />} /> */}
-                {/* <Route path="/sarees_detail_pages" element={<Sarees_Detail_Pages />} /> */}
-                                {/* <Route path="/login" element={<Login />} /> */}
+        <Route path="/home_page" element={<Home_Page/>} />
+                <Route path="/card_detail_page" element={<Card_detail_Page />} />
+              <Route path="/service_menu_page" element={<Service_Menu_Page />} />
 
 
 
