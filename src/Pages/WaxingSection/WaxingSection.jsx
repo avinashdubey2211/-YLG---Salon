@@ -47,8 +47,12 @@
 import React, { useEffect } from "react";
 import AOS from "aos";
 import "aos/dist/aos.css";
+import { useNavigate } from "react-router-dom";
+
 
 const WaxingSection = () => {
+    const navigate = useNavigate();
+  
   useEffect(() => {
     AOS.init({ duration: 1000, once: true });
   }, []);
@@ -79,7 +83,10 @@ const WaxingSection = () => {
         </p>
 
         {/* Button */}
-        <div className="flex justify-center md:justify-start">
+        <div
+          onClick={() => navigate("/notfound")}
+
+         className="flex justify-center md:justify-start">
           <button className="bg-gradient-to-r from-pink-500 via-yellow-400 to-green-400 text-white font-semibold text-sm sm:text-base md:text-lg py-2 sm:py-3 px-6 sm:px-8 md:px-10 rounded-full shadow-md hover:scale-105 transition-transform duration-300">
             VIEW SERVICE MENU
           </button>
